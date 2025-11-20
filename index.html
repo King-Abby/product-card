@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Card</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+    rel="stylesheet"
+  />
+
+  <body class="bg-rose-50 flex items-center justify-center min-h-screen">
+    <div
+      class="bg-white w-full max-w-[650px] md:flex rounded-xl shadow-lg overflow-hidden md:h-[450px]"
+    >
+      <div
+        class="md:w-1/2 h-[250px] md:h-full"
+        style="font-family: 'Montserrat', sans-serif"
+      >
+        <img
+          src="images/image-product-desktop.jpg"
+          class="w-full h-full object-cover"
+          alt="Perfume"
+        />
+      </div>
+
+      <!-- ============================================== -->
+      <div class="md:w-1/2 h-full flex flex-col justify-between p-8">
+        <div class="space-y-4">
+          <p class="uppercase tracking-[0.3em] text-gray-500 text-xs">
+            Perfume
+          </p>
+
+          <h1
+            class="text-3xl font-bold text-gray-900 leading-tight"
+            style="font-family: 'Fraunces', serif"
+          >
+            Gabrielle Essence Eau De Parfum
+          </h1>
+
+          <p
+            class="text-gray-600 text-sm leading-relaxed"
+            style="font-family: 'Montserrat', sans-serif"
+          >
+            A floral, solar and voluptuous interpretation composed by Olivier
+            Polge, Perfumer-Creator for the House of CHANEL.
+          </p>
+
+          <div class="flex items-center gap-4">
+            <span
+              class="text-3xl font-bold text-green-700"
+              style="font-family: 'Fraunces', serif"
+              >$149.99</span
+            >
+            <span
+              class="line-through text-gray-500"
+              style="font-family: 'Fraunces', serif"
+              >$169.99</span
+            >
+          </div>
+        </div>
+        <button
+          class="w-full bg-green-700 hover:bg-green-800 active:bg-green-900 text-white py-3 px-5 rounded-lg font-semibold flex items-center justify-center gap-3 transition-all duration-150 ease-in-out transform active:scale-95 cursor-pointer"
+          style="font-family: 'Montserrat', sans-serif"
+        >
+          <img src="./images/icon-cart.svg" alt="Cart" class="h-5 w-5" />
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
